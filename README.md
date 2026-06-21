@@ -14,15 +14,15 @@
 
 ## 👩‍💻 About Me
 
-I'm a **Senior Data Engineer** with 5 years of experience building scalable data platforms for pharma and healthcare clients at **Deloitte India** (Pfizer account) and previously at **TCS** (GE Healthcare).
+I'm a **Senior Data Engineer** with 5 years of experience building scalable data platforms for pharma and healthcare clients at **Deloitte ** (Pfizer account) and previously at **TCS** (GE Healthcare).
 
 I specialize in designing cloud-native pipelines, lakehouse architectures, and increasingly — **Agentic AI workflows** that bring LLMs into the data stack.
 
 - 🏢 Currently: Senior Data Engineer @ Deloitte · Pfizer account
 - 🏗️ Building: Snowflake + Airflow clinical data platforms at scale
 - 🤖 Exploring: Agentic AI, LangChain, Snowflake Cortex, LLM-powered data pipelines
-- 🎓 Certified: **Databricks Data Engineer Associate** · Pursuing SnowPro Core
-- 🌏 Open to: Senior DE / Analytics Engineer / AI-ML DE roles in **Singapore, UK, Australia**
+- 🎓 Certified: **Databricks Data Engineer Associate** · Pursuing Google Professional Machine Learning Certification
+- 🌏 Open to: Senior DE / Analytics Engineer / AI-ML DE roles
 
 ---
 
