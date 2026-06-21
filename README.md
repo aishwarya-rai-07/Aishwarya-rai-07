@@ -118,17 +118,13 @@ I specialize in designing cloud-native pipelines, lakehouse architectures, and i
 | Certification | Issuer | Status |
 |---|---|---|
 | Databricks Certified Data Engineer Associate | Databricks | ✅ Active |
-| SnowPro Core | Snowflake | 🔄 In Progress |
-| Azure Data Engineer DP-203 | Microsoft | 📅 Planned Q3 2025 |
-| Databricks ML Associate | Databricks | 📅 Planned 2025 |
+| Google Professional Machine Learning Certification | Google | 🔄 In Progress |
 
 ---
 
 ## 🌏 Currently Looking For
 
-I'm actively exploring **Senior Data Engineer**, **Analytics Engineer**, and **AI/ML Data Engineer** roles in:
-
-🇸🇬 **Singapore** · 🇬🇧 **United Kingdom** · 🇦🇺 **Australia** · 🇯🇵 **Japan**
+I'm actively exploring **Senior Data Engineer**, **Analytics Engineer**, and **AI/ML Data Engineer** 
 
 If you're hiring or know someone who is — let's connect!
 
